@@ -18,10 +18,10 @@ Check that iCloud is on for Baby Joey on each iPhone, under Settings › your na
 Baby Joey opens on the child you last looked at. Tap the child's name at the top and choose *All children*. The **…** menu is on that screen.
 
 **How do I restore my purchase on a new iPhone?**
-In the **…** menu, tap *Baby Joey Pro*, then *Restore Purchases*.
+In the **…** menu, tap *Baby Joey Plus*, then *Restore Purchases*.
 
 **How do I cancel my subscription?**
-If you're the one who subscribed: Settings › your name › Subscriptions on your iPhone, or *Baby Joey Pro* › *Manage Subscription* in the app. Caregivers covered by someone else's subscription don't need to do anything.
+If you're the one who subscribed: Settings › your name › Subscriptions on your iPhone, or *Baby Joey Plus* › *Manage Subscription* in the app. Caregivers covered by someone else's subscription don't need to do anything.
 
 **Can I get my data out?**
 Yes, at any time and whether or not you subscribe: use *Export all data (CSV)* in the **…** menu.
