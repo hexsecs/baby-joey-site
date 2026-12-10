@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.url == "/" %}
+  <title>{{ site.title }}: a private baby tracker</title>
+  {% else %}
+  <title>{{ page.title }} · {{ site.title }}</title>
+  {% endif %}
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: '.html', '' }}">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#EFF0F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14162A" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace: '.html', '' }}">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body{% if page.url == "/" %} class="home"{% endif %}>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/assets/icon.svg" alt="" width="32" height="32">
+        <span>Baby Joey</span>
+      </a>
+      <nav aria-label="Site">
+        <a href="/privacy"{% if page.url contains "privacy" %} aria-current="page"{% endif %}>Privacy</a>
+        <a href="/support"{% if page.url contains "support" %} aria-current="page"{% endif %}>Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {% if page.url == "/" %}
+    {{ content }}
+    {% else %}
+    <article class="wrap prose">
+      {{ content }}
+    </article>
+    {% endif %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        <a href="/privacy">Privacy Policy</a> ·
+        <a href="/support">Support</a> ·
+        <a href="mailto:support@babyjoey.app">support@babyjoey.app</a>
+      </p>
+      <p class="quiet">This site sets no cookies, runs no analytics and loads nothing from anyone else. It's hosted on GitHub Pages.</p>
+      <p class="quiet">© 2026 Baby Joey</p>
+    </div>
+  </footer>
+</body>
+</html>
