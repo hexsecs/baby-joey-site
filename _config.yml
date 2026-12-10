@@ -1,3 +1,10 @@
 title: Baby Joey
-description: A private baby tracker for the whole family.
-theme: jekyll-theme-primer
+description: A private baby tracker for the whole family. Your baby's log stays on your devices and in your family's iCloud.
+url: https://babyjoey.app
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
