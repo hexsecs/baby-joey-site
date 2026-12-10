@@ -1,48 +1,78 @@
 ---
 title: Privacy Policy
+description: Baby Joey collects no data. What you record stays on your devices and in your family's iCloud.
 ---
 
 # Privacy Policy
 
-*Effective 27 November 2026*
+*Effective 10 December 2026*
 
-**In short: Baby Joey doesn't collect any data.** There are no analytics, no ads, no tracking, no third-party code and no accounts of our own, and we run no server. What you record stays on your devices and in iCloud. We can't see it.
+**In short: Baby Joey doesn't collect any data.** There are no analytics, no ads, no tracking, no third-party code and no accounts of our own, and we run no server. What you record stays on your devices and in iCloud, shared only with the caregivers you invite. We can't see it.
 
-## What you record and where it's kept
+## What you record
 
-You record things like feeds, bottles (amount and contents), sleeps, diaper changes, pumping sessions and free-text notes. You also record your child's profile: name, and optionally birth date, sex and a photo.
+- **Your family:** the family's name, and each child's name, and optionally their birth date, sex and photo.
+- **Care:** feeds (breastfeeding sides and times, bottles with their amount and contents, and solids with the food, amount and any reaction), sleep, diapers, pumping (amounts and duration) and routines.
+- **Health records:** growth measurements (weight, length and head circumference), medications and the doses given, and vaccinations.
+- **Milestones,** with any photos you choose.
+- **Notes** you add to entries.
+- **Reminders** you set, and family settings such as the night window.
+- **Who logged each entry** (see *Sharing with caregivers*).
 
-- **On your iPhone:** this is stored in the app on your device.
-- **In iCloud:** if iCloud is on, it syncs through Apple's iCloud (CloudKit) to your private iCloud database, so it appears on your other devices. Apple stores it under your Apple Account, and [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) applies to iCloud. We have no access to it.
+When you add a photo, iPhone's photo picker gives Baby Joey only the photos you pick. The app has no access to the rest of your photo library.
 
-## Sharing with other caregivers
+## Where it's kept
 
-When you share a child with another caregiver, everything about that child is shared with the people you invite, through iCloud sharing: the profile and photo, every entry and its notes.
+- **On your iPhone:** everything is stored in the app on your device first, so it works offline.
+- **In iCloud:** if iCloud is on, it syncs through Apple's iCloud (CloudKit), so it appears on your other devices. A family is stored in the iCloud of the person who started it, under their Apple Account. [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) applies to iCloud. We have no access to it.
+- If iCloud is off, everything stays on that iPhone.
 
-- **Who logged what:** each entry is tagged with who logged it. Usually that's an anonymous identifier iCloud assigns to that person for Baby Joey. Briefly, before iCloud confirms who you are, it's a random identifier the app makes for your device, replaced as soon as iCloud confirms. Baby Joey shows a name for the identifier using the details iCloud gives people on the share.
-- **Stopping sharing:** you can stop sharing or remove a person at any time. If someone shared a child with you, that child's data lives in their iCloud, and you can leave the share.
+## Sharing with caregivers
+
+Sharing covers a whole family. Everyone you invite can see everything in it: every child, their profiles and photos, every entry and note, milestones and their photos, health records, reminders and family settings. When you invite someone, you choose whether they can make changes or only view. Everything stays in the iCloud of the person who started the family.
+
+- **Who logged what:** each entry is tagged with who logged it. Usually that's an identifier iCloud assigns to that person for Baby Joey, not their email address or phone number. Briefly, before iCloud confirms who you are, it's a random identifier the app makes for your device, replaced as soon as iCloud confirms. Baby Joey shows a name for each identifier using the details iCloud gives people on the share.
+- **Stopping sharing:** whoever started the family can stop sharing or remove a person at any time. Someone who was shared with can leave. Either way, once iCloud confirms it, that person's iPhone removes its copy of the family. Entries they logged stay in the family.
 
 ## Purchases
 
-The free trial, subscriptions and the one-time lifetime purchase are all handled by Apple. We never receive your name, email or payment details.
+Subscriptions and the one-time lifetime purchase are handled by Apple. We never receive your name, email address or payment details.
 
-So that one purchase covers the whole family, the app writes a small record of it alongside each child the purchaser can edit, including children shared with them. Caregivers on those children can read it. The record holds which caregiver bought it (their anonymous iCloud identifier), the plan, when it expires, and Apple's signed transaction details: a transaction ID and the purchase details Apple includes, such as the date and storefront. It never contains payment card or bank information.
+The free week needs no purchase. The app works it out on your iPhone from the date of your family's first entry. Nothing extra is stored or sent for it.
 
-## Reminders and widgets
+So that one purchase covers the whole family, the app writes a small record of it into the family it covers, where everyone in that family can read it. The record holds which caregiver bought it (their iCloud identifier for Baby Joey), the plan, when it ends, and Apple's signed transaction details: a transaction ID and the purchase details Apple includes, such as the date and storefront. It never contains payment card or bank information. A second small record, kept only in the buyer's own iCloud, notes which family the purchase covers.
 
-Reminders are scheduled as notifications on your iPhone only and are never sent anywhere. Their text can include your child's name, the time of the last feed, and any title you give a reminder.
+## On your iPhone: reminders, widgets, the Lock Screen and Siri
 
-Home Screen and Lock Screen widgets read a short summary that the app writes to a file on your iPhone: your child's name and the times of the last feed, diaper and sleep, plus any timer that's running.
+- **Reminders** sync with your family, so every caregiver sees the same ones. Each iPhone schedules its own notifications, and they're never sent through a server. Their text can include your child's name, recent times such as the last feed, and any title you give a reminder.
+- **Widgets** read a short summary that the app writes to a file on your iPhone. It holds the names of your children and families, the times of the last feed, diaper, sleep and pump, any timer that's running, upcoming reminders, and whether you can log from the widget.
+- **Lock Screen timers:** with Baby Joey Family, a running feed, sleep or routine timer can show on the Lock Screen and in the Dynamic Island, with your child's name. The app starts, updates and ends it on your iPhone, with no push service and no server.
+- **Siri and Shortcuts:** you can log or ask about the last feed or diaper by voice. Apple handles the voice request under its own privacy policy. The logging itself happens in the app on your iPhone.
 
-## Export and deletion
+## Exports, reports and imports
 
-- **Export:** you can export all your data as a CSV file at any time, whether or not you've subscribed. The file includes who logged each entry. It goes wherever you choose to send or save it.
-- **Deleting in the app:** deleted entries and children are hidden, but they're kept in the database, with their contents, marked as deleted. That way the deletion reaches every device and caregiver. Deleting a child hides the child and everything logged for them, but those entries stay stored.
-- **Removing everything:** deleting the app removes the data on that device. To remove Baby Joey's data from your iCloud, use your Apple Account's iCloud storage settings on your iPhone and delete Baby Joey's data there.
+- **CSV export:** you can export your data as a CSV file at any time, whether or not you've subscribed. The file includes who logged each entry. It goes wherever you choose to send or save it.
+- **Pediatrician report:** a PDF made on your iPhone from what you've logged. It goes nowhere until you share it.
+- **Importing from Nara:** the app reads the export file you choose, on your iPhone.
+
+## Deletion
+
+- **Deleting in the app:** deleted entries and children are hidden, but they're kept in the database with their contents, marked as deleted. That way the deletion reaches every device and caregiver. One exception: deleting a milestone discards its photo, and deleting a child discards their milestone photos.
+- **Removing everything:** deleting the app removes its data from that iPhone. To remove Baby Joey's data from iCloud, go to Settings › your name › iCloud, open your iCloud storage, and delete Baby Joey's data there. If you started a family and shared it, that also removes it for everyone you shared it with.
+
+## Diagnostics
+
+The app contains no analytics or crash reporting of its own. If you've chosen in your iPhone's settings to share analytics with app developers, Apple may share crash reports and usage statistics with us, under Apple's privacy policy. Apple decides what those include. They describe how the app ran, such as where it crashed, not the entries you record.
+
+## Our website and email
+
+This website sets no cookies, runs no analytics and loads nothing from anyone else. It's hosted on GitHub Pages, and GitHub may keep logs of visits, such as IP addresses, under [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+If you email us, the message is forwarded through our domain registrar's email service to our inbox. We use it only to reply to you.
 
 ## Children
 
-Baby Joey is for parents and caregivers, not for use by children. Information about a baby is entered by their parent or caregiver and stays in iCloud under their Apple Account, shared only with the caregivers they invite.
+Baby Joey is for parents and caregivers, not for use by children. Information about a baby is entered by their parent or caregiver and stays in iCloud under the Apple Account of whoever started the family, shared only with the caregivers they invite.
 
 ## Changes
 
