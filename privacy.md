@@ -52,8 +52,10 @@ So that one purchase covers the whole family, the app writes a small record of i
 ## Exports, reports and imports
 
 - **CSV export:** you can export your data as a CSV file at any time, whether or not you've subscribed. The file includes who logged each entry. It goes wherever you choose to send or save it.
+- **Backup:** "Back up everything" makes a file, on your iPhone, of everything in your family: every child, entry, note, photo and setting, including deleted entries marked as deleted, and who logged each entry. Like the CSV, it's free at any time and goes only where you choose to send or save it. Keep it somewhere private: anyone with the file can read it.
 - **Pediatrician report:** a PDF made on your iPhone from what you've logged. It goes nowhere until you share it.
 - **Importing from Nara:** the app reads the export file you choose, on your iPhone.
+- **Restoring a backup:** the app reads the backup file you choose, on your iPhone, and adds what it holds to a family you own. That then syncs through your iCloud like anything you log.
 
 ## Deletion
 
