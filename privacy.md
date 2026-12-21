@@ -5,7 +5,7 @@ description: Baby Joey collects no data. What you record stays on your devices a
 
 # Privacy Policy
 
-*Effective 10 December 2026*
+*Effective 21 December 2026*
 
 **In short: Baby Joey doesn't collect any data.** There are no analytics, no ads, no tracking, no third-party code and no accounts of our own, and we run no server. What you record stays on your devices and in iCloud, shared only with the caregivers you invite. We can't see it.
 
@@ -14,7 +14,8 @@ description: Baby Joey collects no data. What you record stays on your devices a
 - **Your family:** the family's name, and each child's name, and optionally their birth date, sex and photo.
 - **Care:** feeds (breastfeeding sides and times, bottles with their amount and contents, and solids with the food, amount and any reaction), sleep, diapers, pumping (amounts and duration) and routines.
 - **Health records:** growth measurements (weight, length and head circumference), medications and the doses given, and vaccinations.
-- **Milestones,** with any photos you choose.
+- **Milestones.**
+- **Photos** you choose to add to any entry.
 - **Notes** you add to entries.
 - **Reminders** you set, and family settings such as the night window.
 - **Who logged each entry** (see *Sharing with caregivers*).
@@ -29,18 +30,22 @@ When you add a photo, iPhone's photo picker gives Baby Joey only the photos you 
 
 ## Sharing with caregivers
 
-Sharing covers a whole family. Everyone you invite can see everything in it: every child, their profiles and photos, every entry and note, milestones and their photos, health records, reminders and family settings. When you invite someone, you choose whether they can make changes or only view. Everything stays in the iCloud of the person who started the family.
+Sharing covers a whole family. Everyone you invite can see everything in it: every child, their profiles and photos, every entry with its note and photo, milestones, health records, reminders and family settings. When you invite someone, you choose whether they can make changes or only view. Everything stays in the iCloud of the person who started the family.
 
 - **Who logged what:** each entry is tagged with who logged it. Usually that's an identifier iCloud assigns to that person for Baby Joey, not their email address or phone number. Briefly, before iCloud confirms who you are, it's a random identifier the app makes for your device, replaced as soon as iCloud confirms. Baby Joey shows a name for each identifier using the details iCloud gives people on the share.
 - **Stopping sharing:** whoever started the family can stop sharing or remove a person at any time. Someone who was shared with can leave. Either way, once iCloud confirms it, that person's iPhone removes its copy of the family. Entries they logged stay in the family.
 
 ## Purchases
 
-Subscriptions and the one-time lifetime purchase are handled by Apple. We never receive your name, email address or payment details.
+Subscriptions and one-time purchases (lifetime and extra families) are handled by Apple. We never receive your name, email address or payment details.
 
 The free week needs no purchase. The app works it out on your iPhone from the date of your family's first entry. Nothing extra is stored or sent for it.
 
-So that one purchase covers the whole family, the app writes a small record of it into the family it covers, where everyone in that family can read it. The record holds which caregiver bought it (their iCloud identifier for Baby Joey), the plan, when it ends, and Apple's signed transaction details: a transaction ID and the purchase details Apple includes, such as the date and storefront. It never contains payment card or bank information. A second small record, kept only in the buyer's own iCloud, notes which family the purchase covers.
+So that one purchase covers the whole family, the app writes a small record of it into the family it covers, where everyone in that family can read it. The record holds which caregiver bought it (their iCloud identifier for Baby Joey), the plan, when it ends, and Apple's signed transaction details: a transaction ID and the purchase details Apple includes, such as the date and storefront. It never contains payment card or bank information. A second small record, kept only in the buyer's own iCloud, notes which family the purchase covers, when it last moved and the family it moved from, so a move can be undone within a day.
+
+An extra family, bought for one more family when your plan already covers one, works the same way: a record in that family, and a record in your own iCloud with Apple's signed transaction details, because the App Store doesn't restore this kind of purchase. Neither holds payment card or bank information.
+
+If you move your plan to the wrong family, the app can show a short request code for you to email us. It's made on your iPhone from the purchase and its last move, and doesn't reveal either. The code we send back works only in the app, for that move.
 
 ## On your iPhone: reminders, widgets, the Lock Screen and Siri
 
@@ -59,7 +64,7 @@ So that one purchase covers the whole family, the app writes a small record of i
 
 ## Deletion
 
-- **Deleting in the app:** deleted entries and children are hidden, but they're kept in the database with their contents, marked as deleted. That way the deletion reaches every device and caregiver. One exception: deleting a milestone discards its photo, and deleting a child discards their milestone photos.
+- **Deleting in the app:** deleted entries and children are hidden, but they're kept in the database with their contents, marked as deleted. That way the deletion reaches every device and caregiver. One exception: deleting an entry discards its photo, and deleting a child discards the photos on all their entries.
 - **Removing everything:** deleting the app removes its data from that iPhone. To remove Baby Joey's data from iCloud, go to Settings › your name › iCloud, open your iCloud storage, and delete Baby Joey's data there. If you started a family and shared it, that also removes it for everyone you shared it with.
 
 ## Diagnostics
