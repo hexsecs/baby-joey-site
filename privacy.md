@@ -5,7 +5,7 @@ description: Baby Joey collects no data. What you record stays on your devices a
 
 # Privacy Policy
 
-*Effective 10 December 2026*
+*Effective 21 December 2026*
 
 **In short: Baby Joey doesn't collect any data.** There are no analytics, no ads, no tracking, no third-party code and no accounts of our own, and we run no server. What you record stays on your devices and in iCloud, shared only with the caregivers you invite. We can't see it.
 
@@ -37,11 +37,15 @@ Sharing covers a whole family. Everyone you invite can see everything in it: eve
 
 ## Purchases
 
-Subscriptions and the one-time lifetime purchase are handled by Apple. We never receive your name, email address or payment details.
+Subscriptions and one-time purchases (lifetime and extra families) are handled by Apple. We never receive your name, email address or payment details.
 
 The free week needs no purchase. The app works it out on your iPhone from the date of your family's first entry. Nothing extra is stored or sent for it.
 
-So that one purchase covers the whole family, the app writes a small record of it into the family it covers, where everyone in that family can read it. The record holds which caregiver bought it (their iCloud identifier for Baby Joey), the plan, when it ends, and Apple's signed transaction details: a transaction ID and the purchase details Apple includes, such as the date and storefront. It never contains payment card or bank information. A second small record, kept only in the buyer's own iCloud, notes which family the purchase covers.
+So that one purchase covers the whole family, the app writes a small record of it into the family it covers, where everyone in that family can read it. The record holds which caregiver bought it (their iCloud identifier for Baby Joey), the plan, when it ends, and Apple's signed transaction details: a transaction ID and the purchase details Apple includes, such as the date and storefront. It never contains payment card or bank information. A second small record, kept only in the buyer's own iCloud, notes which family the purchase covers, when it last moved and the family it moved from, so a move can be undone within a day.
+
+An extra family, bought for one more family when your plan already covers one, works the same way: a record in that family, and a record in your own iCloud with Apple's signed transaction details, because the App Store doesn't restore this kind of purchase. Neither holds payment card or bank information.
+
+If you move your plan to the wrong family, the app can show a short request code for you to email us. It's made on your iPhone from the purchase and its last move, and doesn't reveal either. The code we send back works only in the app, for that move.
 
 ## On your iPhone: reminders, widgets, the Lock Screen and Siri
 
