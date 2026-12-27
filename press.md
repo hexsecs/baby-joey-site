@@ -34,7 +34,7 @@ Download any image to use with coverage of Baby Joey.
 - [Midnight mode](/assets/press/3-midnight.png)
 - [The week at a glance](/assets/press/4-week.png)
 - [Baby Joey Family](/assets/press/5-paywall.png)
-- [Growth on the WHO curves](/assets/press/6-growth.png)
+- [Growth on the CDC curves](/assets/press/6-growth.png)
 - [App icon, 1024 × 1024](/assets/press/icon-1024.png)
 
 Baby Joey keeps records. It doesn't give medical advice.
