@@ -105,6 +105,12 @@ a:hover { text-decoration-thickness: 2px; }
 .availability::before {
   content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--honey);
 }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0; }
+.button {
+  display: inline-block; background: var(--accent); color: var(--on-accent);
+  padding: 12px 22px; border-radius: 999px; font-weight: 600; text-decoration: none;
+}
+.button:hover { text-decoration: underline; }
 .hero-art { justify-self: center; }
 .hero-art img {
   width: min(320px, 70vw); height: auto; border-radius: 22.5%;
