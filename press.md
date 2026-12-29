@@ -13,7 +13,7 @@ For questions or a review copy, email [support@babyjoey.app](mailto:support@baby
 
 - **What it is:** a baby tracker for feeds, sleep, diapers and pumping, plus growth, milestones, medications and vaccinations.
 - **Platform:** iPhone, iOS 17 or later.
-- **Status:** public beta on [TestFlight](https://testflight.apple.com/join/eter48v1) now, coming soon to the App Store.
+- **Status:** [available now on the App Store](https://apps.apple.com/app/id6847959164), free to download, with a public beta on [TestFlight](https://testflight.apple.com/join/eter48v1).
 - **Price:** free to download. Logging for one parent is free for good, and every new family gets 7 days of everything. Baby Joey Family costs $6.99 a month, $39.99 a year or $79.99 once.
 - **Privacy:** logs, photos and settings sync through Apple's iCloud, shared only with the caregivers a parent invites. No ads, no analytics, no tracking and no third-party code.
 

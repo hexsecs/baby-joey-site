@@ -111,6 +111,8 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 12px 22px; border-radius: 999px; font-weight: 600; text-decoration: none;
 }
 .button:hover { text-decoration: underline; }
+.store-badge { display: inline-block; padding: 13px 0; line-height: 0; }
+.store-badge img { height: 54px; width: auto; }
 .hero-art { justify-self: center; }
 .hero-art img {
   width: min(320px, 70vw); height: auto; border-radius: 22.5%;
